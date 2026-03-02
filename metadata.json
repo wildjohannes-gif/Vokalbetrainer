@@ -1,0 +1,5 @@
+{
+  "name": "VokabelMeister",
+  "description": "Eine interaktive Vokabellern-App mit Filtern für Buch, Unit und Seite sowie multiple-choice Abfragen.",
+  "requestFramePermissions": []
+}
